@@ -62,7 +62,7 @@ export default function OnboardingScreen() {
 
       {/* Get Started button */}
       <View className="px-6 pb-6">
-        <TouchableOpacity className="bg-primary rounded-[20px] py-4.5 flex-row items-center justify-center gap-2" activeOpacity={0.85} onPress={() => router.push("/")}>
+        <TouchableOpacity className="bg-primary rounded-[20px] py-4.5 flex-row items-center justify-center gap-2" activeOpacity={0.85} onPress={() => router.push("/sign-up")}>
           <Text className="text-body-lg font-semibold text-white">Get Started</Text>
           <Text className="text-[22px] leading-[24px] font-semibold text-white">›</Text>
         </TouchableOpacity>
